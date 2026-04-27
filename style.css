@@ -1,0 +1,70 @@
+:root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --primary: #38bdf8;
+    --secondary: #fb7185; /* For comparisons */
+    --success: #4ade80;   /* For sorted bars */
+    --text: #f8fafc;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header & Controls */
+.controls {
+    background: var(--card-bg);
+    padding: 20px 40px;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    display: flex;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+button {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: var(--primary);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px var(--primary);
+}
+
+/* Visualizer Container */
+#array-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 450px;
+    width: 90%;
+    max-width: 1000px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* The Glowing Bars */
+.bar {
+    width: 14px;
+    margin: 0 2px;
+    background: linear-gradient(to top, var(--primary), #0ea5e9);
+    border-radius: 4px 4px 0 0;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+    transition: height 0.2s ease, background-color 0.1s;
+}
